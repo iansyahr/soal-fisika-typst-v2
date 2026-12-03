@@ -1,0 +1,12 @@
+{
+  "name": "soal-fisika-typst-v2",
+  "version": "2.0.0",
+  "description": "Skill untuk mengubah soal fisika (teks/foto/PDF) menjadi dokumen Typst A4 2 kolom hemat tinta dan meng-compile-nya ke PDF.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Muhamad Apriansyah Ramadhan",
+    "url": "https://github.com/iansyahr"
+  },
+  "homepage": "https://github.com/iansyahr/soal-fisika-typst-v2",
+  "repository": "https://github.com/iansyahr/soal-fisika-typst-v2"
+}
